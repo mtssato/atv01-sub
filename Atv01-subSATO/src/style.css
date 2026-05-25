@@ -17,8 +17,8 @@ body{
 }
 
 .card{
-    width: 220px;
-    height: 350px;
+    width: 440px;
+    height: 500px;
     border: 1px solid rgb(189, 30, 30);
 
     display: flex;
@@ -26,16 +26,15 @@ body{
     align-items: center;
     justify-content: center;
     font-family: "Bebas Neue", sans-serif;
-
-    padding: 20px;
-
+    padding: 40px;
     transition: 0.5s;
 }
 
 .card img{
-    width: 60px;
+    width: 80px;
     margin-bottom: 20px;
 }
+
 
 .card h2{
     margin-bottom: 20px;
@@ -61,7 +60,7 @@ body{
 
 /* hover rosa */
 .card:hover{
-    background-color: rgb(189, 39, 39);
+    background-color: rgb(99, 0, 0);
     color: white;
 }
 
